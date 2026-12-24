@@ -1,0 +1,18 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.so
+*.o
+
+# Virtual environments
+.venv/
+venv/
+
+# Tooling
+.vscode/
+.idea/
